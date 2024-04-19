@@ -19,13 +19,6 @@ TODO -- insert link to docker image
 The solution provides Construction API (mutation of data) and Data API (read data)  with  REST API that allows you to interact with the Cardano blockchain in a standard for Rosetta API way: 
 
 
-**Figure 2. Container Diagram**
-![Container Diagram](media/PackageDiagram.drawio.svg)
-
-From the Rosetta API it is recommended to have only one container with all components packaged inside.
-See detailed description here:  [Docker deployment](https://docs.cloud.coinbase.com/rosetta/docs/docker-deployment#dockerfile-expectations )
-
-
 ## Implementation
 
 The solution consist of the following four components: 
@@ -58,4 +51,11 @@ TODO
 ## Deployment
 
 TODO: Helm chart / docker compose description (link)?
+
+**Figure 2. Container Diagram**
+![Container Diagram](media/PackageDiagram.drawio.svg)
+
+From the Rosetta API it is recommended to have only one container with all components packaged inside.
+See detailed description here:  [Docker deployment](https://docs.cloud.coinbase.com/rosetta/docs/docker-deployment#dockerfile-expectations )
+
 
