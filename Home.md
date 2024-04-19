@@ -34,7 +34,7 @@ Yaci Indexer App retrieves data on per block basis from the Cardano Node and sto
 
 Rosetta API App in case of [Data API](https://docs.cloud.coinbase.com/rosetta/docs/data-api-overview) read data from Postgres database and in case of [Construction API](https://docs.cloud.coinbase.com/rosetta/docs/construction-api-overview) it uses Cardano Node to submit transactions to the blockchain.
 
-**Figure 3. Component Diagram**
+**Figure 2. Component Diagram**
 
 ![Component Diagram](media/ComponentDiagram.drawio.svg)
 
@@ -52,7 +52,7 @@ TODO
 
 TODO: Helm chart / docker compose description (link)?
 
-**Figure 2. Container Diagram**
+**Figure 3. Container Diagram**
 ![Container Diagram](media/PackageDiagram.drawio.svg)
 
 From the Rosetta API it is recommended to have only one container with all components packaged inside.
