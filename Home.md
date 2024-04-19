@@ -4,26 +4,26 @@
 
 This solution is an implementation of the [Rosetta API](https://docs.cloud.coinbase.com/rosetta/docs/welcome) specification for Cardano Blockchain.
 
-The specific changes in this implementation can be found in [cardano-specific-api-additions](https://github.com/cardano-foundation/cardano-rosetta-java/blob/main/docs/cardano-specific-api-additions.md)
-
-To use this Rosetta API for Cardano you can build the project from source or use the pre-built docker image.
-TODO -- insert link to docker image
-
-
-The solution provides Construction API (mutation of data) and Data API (read data)  with  REST API that allows you to interact with the Cardano blockchain in a standard for Rosetta API way: 
-
 Here and below we use [C4](https://en.wikipedia.org/wiki/C4_model) notation to describe the solution architecture.
 
 **Figure 1. Context Diagram**
 
 ![Context Diagram](media/ContextDiagram.drawio.svg)
 
-From the Rosetta API it is recommended to have only one container with all components packaged inside.
-See detailed description here:  [Docker deployment](https://docs.cloud.coinbase.com/rosetta/docs/docker-deployment#dockerfile-expectations )
+
+The specific changes in this implementation can be found in [cardano-specific-api-additions](https://github.com/cardano-foundation/cardano-rosetta-java/blob/main/docs/cardano-specific-api-additions.md)
+
+To use this Rosetta API for Cardano you can build the project from source or use the pre-built docker image.
+TODO -- insert link to docker image
+
+The solution provides Construction API (mutation of data) and Data API (read data)  with  REST API that allows you to interact with the Cardano blockchain in a standard for Rosetta API way: 
+
 
 **Figure 2. Container Diagram**
+![Container Diagram](media/PackageDiagram.drawio.svg)
 
-<img src="media/PackageDiagram.drawio.svg" width="524" height="324">
+From the Rosetta API it is recommended to have only one container with all components packaged inside.
+See detailed description here:  [Docker deployment](https://docs.cloud.coinbase.com/rosetta/docs/docker-deployment#dockerfile-expectations )
 
 
 ## Implementation
