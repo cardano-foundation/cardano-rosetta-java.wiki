@@ -16,14 +16,15 @@ Here and below we use [C4](https://en.wikipedia.org/wiki/C4_model) notation to d
 
 **Figure 1. Context Diagram**
 
-![Context](media/ContextDiagram.drawio.svg)
+<img src="media/ContextDiagram.drawio.svg" width="324" height="324">
+
 
 From the Rosetta API it is recommended to have only one container with all components packaged inside.
-See detailed description here:  [Docker deployment](https://docs.cloud.coinbase.com/rosetta/docs/docker-deployment#dockerfile-expectations)
+See detailed description here:  [Docker deployment](https://docs.cloud.coinbase.com/rosetta/docs/docker-deployment#dockerfile-expectations )
 
 **Figure 2. Container Diagram**
-![Package Diagram](media/PackageDiagram.drawio.svg)
 
+<img src="media/PackageDiagram.drawio.svg" width="524" height="324">
 
 
 ## Implementation
@@ -42,8 +43,8 @@ Yaci Indexer App retrieves data on per block basis from the Cardano Node and sto
 Rosetta API App in case of [Data API](https://docs.cloud.coinbase.com/rosetta/docs/data-api-overview) read data from Postgres database and in case of [Construction API](https://docs.cloud.coinbase.com/rosetta/docs/construction-api-overview) it uses Cardano Node to submit transactions to the blockchain.
 
 **Figure 3. Component Diagram**
+<img src="media/ComponentDiagram.drawio.svg" width="524" height="524">
 
-![Component Diagram](media/ComponentDiagram.drawio.svg)
 
 ### Cardano Node
 TODO
