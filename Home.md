@@ -43,8 +43,8 @@ Yaci Indexer App retrieves data on per block basis from the Cardano Node and sto
 Rosetta API App in case of [Data API](https://docs.cloud.coinbase.com/rosetta/docs/data-api-overview) read data from Postgres database and in case of [Construction API](https://docs.cloud.coinbase.com/rosetta/docs/construction-api-overview) it uses Cardano Node to submit transactions to the blockchain.
 
 **Figure 3. Component Diagram**
-<img src="media/ComponentDiagram.drawio.svg" width="524" height="524">
 
+![Component Diagram](media/ComponentDiagram.drawio.svg)
 
 ### Cardano Node
 TODO
