@@ -16,8 +16,7 @@ Here and below we use [C4](https://en.wikipedia.org/wiki/C4_model) notation to d
 
 **Figure 1. Context Diagram**
 
-<img src="media/ContextDiagram.drawio.svg" width="324" height="324">
-
+![Context Diagram](media/ContextDiagram.drawio.svg)
 
 From the Rosetta API it is recommended to have only one container with all components packaged inside.
 See detailed description here:  [Docker deployment](https://docs.cloud.coinbase.com/rosetta/docs/docker-deployment#dockerfile-expectations )
