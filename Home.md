@@ -39,18 +39,30 @@ Rosetta API App in case of [Data API](https://docs.cloud.coinbase.com/rosetta/do
 ![Component Diagram](media/ComponentDiagram.drawio.svg)
 
 ### Cardano Node
-TODO
+The [Cardano node](https://github.com/IntersectMBO/cardano-node#overview-of-the-cardano-node-repository) is the top-level component within the network. Network nodes connect to each other within the networking layer, which is the driving force for delivering information exchange requirements. This includes new block diffusion and transaction information for establishing a better data flow. Cardano nodes maintain connections with peers that have been chosen via a custom peer-selection process.
+https://docs.cardano.org/learn/cardano-node
+
 ### Yaci Indexer App
-TODO
+For indexing data from Cardano Blockchain we are using [yaci-store](https://github.com/bloxbean/yaci-store) project. This project provides a set of Spring Boot starters with customization possibility. 
+
+To limit data footprint we use a set of mappers to map Cardano Blockchain block data to the data only required by the Rosetta API.
+
 ### Rosetta API App
-TODO
-### Postgres Database
-TODO
+The Rosetta API App is a Spring Boot application that provides a REST API for interacting with the Cardano blockchain. 
+
+For [Data API](https://docs.cloud.coinbase.com/rosetta/docs/data-api-overview) it reads aggregated data from the database. 
+
+For [Construction API](https://docs.cloud.coinbase.com/rosetta/docs/construction-api-overview) it sends transactions into Cardano Blockchain using [cardano-client-lib](https://github.com/bloxbean/cardano-client-lib)
+
+### Database
+You can use any relational database, such as MySql, Postgres SQL or H2 database. 
+The scheme is created automatically by the application
+(JPA).
 
 
 ## Deployment
 
-TODO: Helm chart / docker compose description (link)?
+TODO: Helm chart / docker compose description
 
 **Figure 3. Container Diagram**
 ![Container Diagram](media/PackageDiagram.drawio.svg)
