@@ -1,4 +1,5 @@
-# Rosetta API for Cardano Blockchain
+# Architecture Overview
+**Rosetta API for Cardano Blockchain**
 
 ## Context
 
