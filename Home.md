@@ -15,7 +15,8 @@ Here and below we use [C4](https://en.wikipedia.org/wiki/C4_model) notation to d
 The specific changes in this implementation can be found in [cardano-specific-api-additions](https://github.com/cardano-foundation/cardano-rosetta-java/blob/main/docs/cardano-specific-api-additions.md)
 
 To use this Rosetta API for Cardano you can build the project from source or use the pre-built docker image.
-TODO -- insert link to docker image
+
+_TODO -- insert link to docker image_
 
 The solution provides Construction API (mutation of data) and Data API (read data)  with  REST API that allows you to interact with the Cardano blockchain in a standard for Rosetta API way: 
 
@@ -27,13 +28,13 @@ The solution consist of the following four components:
 - Cardano Node
 - Yaci Indexer App (extended from [yaci-store](https://github.com/bloxbean/yaci-store))
 - Rosetta API App
-- Postgres Database
+- Database
 
 This solution relies on the Cardano Node to provide the blockchain data. The Cardano Node is a full node that stores the entire history of the Cardano blockchain. The Cardano Node is used to query the blockchain data and to submit transactions to the blockchain.
 
-Yaci Indexer App retrieves data on per block basis from the Cardano Node and stores it in a Postgres database. The data stored in efficient way that is only required by the Rosetta API.
+Yaci Indexer App retrieves data on per block basis from the Cardano Node and stores it in a database. The data stored in efficient way that is only required by the Rosetta API.
 
-Rosetta API App in case of [Data API](https://docs.cloud.coinbase.com/rosetta/docs/data-api-overview) read data from Postgres database and in case of [Construction API](https://docs.cloud.coinbase.com/rosetta/docs/construction-api-overview) it uses Cardano Node to submit transactions to the blockchain.
+Rosetta API App in case of [Data API](https://docs.cloud.coinbase.com/rosetta/docs/data-api-overview) read data from the database and in case of [Construction API](https://docs.cloud.coinbase.com/rosetta/docs/construction-api-overview) it uses Cardano Node to submit transactions to the blockchain.
 
 **Figure 2. Component Diagram**
 
@@ -63,7 +64,7 @@ The scheme is created automatically by the application
 
 ## Deployment
 
-TODO: Helm chart / docker compose description
+_TODO: Helm chart / docker compose description_
 
 **Figure 3. Container Diagram**
 ![Container Diagram](media/PackageDiagram.drawio.svg)
