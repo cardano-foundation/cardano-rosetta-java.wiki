@@ -64,12 +64,17 @@ The scheme is created automatically by the application
 
 ## Deployment
 
-_TODO: Helm chart / docker compose description_
+_TODO: Add link to  helm chart / docker compose files_
+
+We provide two modes of deployment:
+- All-in-one container mode (packing everything into one container)
+- Docker compose with multiple containers 
+
+Rosetta API deployment documentation can be found here: [Docker deployment](https://docs.cloud.coinbase.com/rosetta/docs/docker-deployment#dockerfile-expectations )
+
 
 **Figure 3. Container Diagram**
 ![Container Diagram](media/PackageDiagram.drawio.svg)
 
-From the Rosetta API it is recommended to have only one container with all components packaged inside.
-See detailed description here:  [Docker deployment](https://docs.cloud.coinbase.com/rosetta/docs/docker-deployment#dockerfile-expectations )
 
 
