@@ -6,7 +6,7 @@ Cardano-node is compiled inside the image from source.
 The api and yaci-indexer modules are compiled inside the image from source.  
 Postgres is installed from the repository.
 
-Entrypoint file ``entrypoint.sh`` run all and creates the database and the postgres user.
+Entrypoint file ``entrypoint.sh`` runs all and creates the database and the postgres user.
 
 ### 1. Build
 ```
@@ -57,7 +57,7 @@ We can mount a volume with Cardano node data to ``/data/db`` to prevent loading 
 ````
 docker run --env-file .\docker\.env.dockerfile -p 8081:8081 -v {custom_folder}:/config -it {image_name}:latest
 ````
-The cardano node configuration json's are stored in the ``config`` folder and copied into the image on build.
+The cardano node configuration jsons are stored in the ``config`` folder and copied into the image on build.
 If we want to use a custom configuration without rebuilding the image, we can mount a volume with configs to ``/config``
 
 ### 7. Logs location
