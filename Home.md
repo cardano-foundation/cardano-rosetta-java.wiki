@@ -23,7 +23,7 @@ The solution provides Construction API (mutation of data) and Data API (read dat
 
 ## Implementation
 
-The solution consist of the following four components: 
+The solution consists of the following four components: 
 
 - Cardano Node
 - Yaci Indexer App (extended from [yaci-store](https://github.com/bloxbean/yaci-store))
@@ -45,7 +45,7 @@ The [Cardano node](https://github.com/IntersectMBO/cardano-node#overview-of-the-
 https://docs.cardano.org/learn/cardano-node
 
 ### Yaci Indexer App
-For indexing data from Cardano Blockchain we are using [yaci-store](https://github.com/bloxbean/yaci-store) project. This project provides a set of Spring Boot starters with customization possibility. 
+For indexing data from Cardano Blockchain we are using [yaci-store](https://github.com/bloxbean/yaci-store) project. This project provides a set of Spring Boot starters with customization possibilities. 
 
 To limit data footprint we use a set of mappers to map Cardano Blockchain block data to the data only required by the Rosetta API.
 
