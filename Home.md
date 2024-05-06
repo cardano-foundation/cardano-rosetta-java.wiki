@@ -4,7 +4,7 @@
 - [2. Cardano specific API Additions](./2.-Cardano-Specific-API-Additions)
 - [3. Getting Started with H2](./3.-Getting-Started-with-H2.md)
 - [4. Getting Started with Docker](./4.-Getting-Started-with-Docker)
-- [5. Environment Variables](./5.-Environment-Variables.md)
+- [5. Environment Variables](./5.-Environment-Variables)
 - [6. Install-Cardano-Node](./6.-Install-Cardano-Node)
 - [Contributing Guidelines](./CONTRIBUTING)
 
