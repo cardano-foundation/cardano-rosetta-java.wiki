@@ -1,8 +1,8 @@
 ## Rosetta API for Cardano Blockchain
 
-- [Architecture Overview](./1.-Architecture)
-- [Cardano specific API Additions](https://github.com/cardano-foundation/cardano-rosetta-java/wiki/Cardano-specific-api-additions)
-- User guides
+- [1. Architecture Overview](./1.-Architecture)
+- [2. Cardano specific API Additions](./2-Cardano-specific-api-additions)
+- 3. User guides
     - [Build Dockerfile](docs/Dockerfile.md)
 - Development Guides
     - [Getting Started with H2](docs/dev-h2-quick-start-guide.md)
