@@ -1,13 +1,13 @@
 ## Rosetta API for Cardano Blockchain
 
 - [1. Architecture Overview](./1.-Architecture)
-- [2. Cardano specific API Additions](./2-Cardano-specific-api-additions)
+- [2. Cardano specific API Additions](./2.-Cardano-Specific-API-Additions)
 - 3. User guides
     - [Build Dockerfile](docs/Dockerfile.md)
 - Development Guides
-    - [Getting Started with H2](docs/dev-h2-quick-start-guide.md)
-    - [Getting Started with Docker](docs/docker-getting-started-guide)
-- [Environment Variables](docs/environment-variables.md)
+    - [Getting Started with H2](./3.-Getting-Started-with-H2.md)
+    - [Getting Started with Docker](./4.-Getting-Started-with-Docker)
+- [Environment Variables](./5.-Environment-Variables.md)
 - [Contributing Guidelines](./CONTRIBUTING)
 
 
