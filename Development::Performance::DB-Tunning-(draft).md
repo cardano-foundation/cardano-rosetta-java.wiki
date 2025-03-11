@@ -3,10 +3,10 @@ In order to diagnose Postgres SQL queries
 Enter docker container:<BR>
 ```docker exec -ti cardano-rosetta-java-db-1 /bin/bash```
 
-Connect to psql inside of docker container:
+Connect to psql inside of docker container:<BR>
 `PGPASSWORD=weakpwd#123_d psql -h localhost -p 5433 -d rosetta-java  -U rosetta_db_admin`
 
-Postgres SQL Performance Monitoring Options
+**Postgres SQL Performance Monitoring Options**
 
 Yes! You can **monitor all queries** in PostgreSQL and check whether they are using indexes using **pg_stat_statements**, logging, and EXPLAIN tools.
 
