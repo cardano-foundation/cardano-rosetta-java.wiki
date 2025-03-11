@@ -1,6 +1,6 @@
 In order to diagnose Postgres SQL queries
 
-Enter docker container:
+Enter docker container:<BR>
 ```docker exec -ti cardano-rosetta-java-db-1 /bin/bash```
 
 Connect to psql inside of docker container:
