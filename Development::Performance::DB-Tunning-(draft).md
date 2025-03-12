@@ -4,7 +4,7 @@ Enter docker container:<BR>
 ```docker exec -ti cardano-rosetta-java-db-1 /bin/bash```
 
 Connect to psql inside of docker container:<BR>
-`PGPASSWORD=weakpwd#123_d psql -h localhost -p 5433 -d rosetta-java  -U rosetta_db_admin`
+`PGPASSWORD=weakpwd#123_d psql -h localhost -p 5432 -d rosetta-java  -U rosetta_db_admin`
 
 **Postgres SQL Performance Monitoring Options**
 
