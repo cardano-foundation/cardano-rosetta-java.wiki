@@ -96,13 +96,13 @@ Parameter Descriptions:
 - **Low IOPS & SSD**: Tuning is more conservative. Focus on optimizing shared buffers, work memory, and connection count for moderate workloads.
 - **High IOPS & NVMe**: Can handle more aggressive tuning, especially for workloads that involve heavy writes and large data sets. Increase shared buffers, effective cache size, and connection limits as needed.
 
-Explanation:
-	•	Configuration ID: Sequential ID to identify different machine sizes.
-	•	CPU Core Count: The number of CPU cores for the machine.
-	•	RAM: Amount of RAM available, affecting cache sizes and work memory.
-	•	Storage Type: The type of storage being used (SSD or NVMe).
-	•	Virtualized: Indicates whether the system is virtualized or running on real hardware.
-	•	IOPS Type: This column distinguishes between low IOPS and high IOPS setups. High IOPS typically refers to systems using NVMe storage with low latency and high throughput.
-	•	Parameters: Different PostgreSQL parameters are tuned based on the configuration, focusing on concurrent connections, memory allocation, and write performance.
+### Explanation:
+	-	Configuration ID: Sequential ID to identify different machine sizes.
+	-	CPU Core Count: The number of CPU cores for the machine.
+	-	RAM: Amount of RAM available, affecting cache sizes and work memory.
+	-	Storage Type: The type of storage being used (SSD or NVMe).
+	-	Virtualized: Indicates whether the system is virtualized or running on real hardware.
+	-	IOPS Type: This column distinguishes between low IOPS and high IOPS setups. High IOPS typically refers to systems using NVMe storage with low latency and high throughput.
+	-	Parameters: Different PostgreSQL parameters are tuned based on the configuration, focusing on concurrent connections, memory allocation, and write performance.
 
 
