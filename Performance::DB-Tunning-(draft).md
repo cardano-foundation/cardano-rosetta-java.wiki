@@ -13,7 +13,7 @@ DB_POSTGRES_CHECKPOINT_COMPLETION_TARGET=0.5
 DB_POSTGRES_RANDOM_PAGE_COST=4.0
 ```
 
-A brief description of parameters is below:
+## A brief description of parameters is below:
 **Default PostgreSQL 14.x Values:**
 - max_connections: 100 (default number of concurrent connections PostgreSQL can handle).
 - shared_buffers: 128MB (default memory allocated for caching database blocks).
