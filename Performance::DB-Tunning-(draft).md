@@ -24,7 +24,7 @@ DB_POSTGRES_RANDOM_PAGE_COST=4.0
 - **checkpoint_completion_target**: 0.5 (default time spread for checkpoint operations).
 - **random_page_cost**: 4.0 (default cost of a non-sequential page read).
 
-Parameter Descriptions:
+Rosetta Docker Parameter Descriptions (e.g. in .env.docker-compose file):
 - **DB_POSTGRES_MAX_CONNECTIONS**:
 		Description: The maximum number of concurrent connections PostgreSQL will allow.
 		Default: 100
