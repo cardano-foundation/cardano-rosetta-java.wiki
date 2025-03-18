@@ -7,9 +7,9 @@
 `PGPASSWORD=weakpwd#123_d psql -h localhost -p 5432 -d rosetta-java  -U rosetta_db_admin`
 
 ## Postgres Config File Location:
-
+```
 /var/lib/postgresql/data/postgresql.conf
-
+```
 **Postgres SQL Performance Monitoring Options**
 
 ---
