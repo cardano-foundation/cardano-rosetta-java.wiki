@@ -1,8 +1,8 @@
 # Introduction
 
 Our current postgres parameters are set to Postgres 14.11 bullseye recommendations:<BR>
-
 ## PostgreSQL Tuning (PostgreSQL Defaults)
+```
 DB_POSTGRES_MAX_CONNECTIONS=100
 DB_POSTGRES_SHARED_BUFFERS=128MB
 DB_POSTGRES_EFFECTIVE_CACHE_SIZE=4GB
@@ -11,6 +11,7 @@ DB_POSTGRES_MAINTENANCE_WORK_MEM=64MB
 DB_POSTGRES_WAL_BUFFERS=16MB
 DB_POSTGRES_CHECKPOINT_COMPLETION_TARGET=0.5
 DB_POSTGRES_RANDOM_PAGE_COST=4.0
+```
 
 A brief description of parameters is below:
 **Default PostgreSQL 14.x Values:**
@@ -24,38 +25,38 @@ A brief description of parameters is below:
 - random_page_cost: 4.0 (default cost of a non-sequential page read).
 
 Parameter Descriptions:
-	1.	DB_POSTGRES_MAX_CONNECTIONS:
-	•	Description: The maximum number of concurrent connections PostgreSQL will allow.
-	•	Default: 100
-	•	Recommendation: Adjust based on the anticipated load and number of concurrent clients.
-	2.	DB_POSTGRES_SHARED_BUFFERS:
-	•	Description: The amount of memory PostgreSQL will allocate for caching data blocks. This significantly impacts the performance of data access operations.
-	•	Default: 128MB
-	•	Recommendation: Typically set to 25% of total system RAM for production systems, but depends on available system resources.
+1.	DB_POSTGRES_MAX_CONNECTIONS:
+		Description: The maximum number of concurrent connections PostgreSQL will allow.
+		Default: 100
+		Recommendation: Adjust based on the anticipated load and number of concurrent clients.
+2.	DB_POSTGRES_SHARED_BUFFERS:
+		Description: The amount of memory PostgreSQL will allocate for caching data blocks. This significantly impacts the performance of data access operations.
+		Default: 128MB
+		Recommendation: Typically set to 25% of total system RAM for production systems, but depends on available system resources.
 	3.	DB_POSTGRES_EFFECTIVE_CACHE_SIZE:
-	•	Description: A rough estimate of how much memory is available for caching data in the operating system and PostgreSQL. It helps PostgreSQL to optimize query plans.
-	•	Default: 4GB
-	•	Recommendation: Set to around 50-75% of system RAM for systems with large datasets.
+		Description: A rough estimate of how much memory is available for caching data in the operating system and PostgreSQL. It helps PostgreSQL to optimize query plans.
+		Default: 4GB
+		Recommendation: Set to around 50-75% of system RAM for systems with large datasets.
 	4.	DB_POSTGRES_WORK_MEM:
-	•	Description: The amount of memory allocated for each individual query operation (like sorting and hashing). This is per operation, so high values can increase memory usage for complex queries.
-	•	Default: 4MB
-	•	Recommendation: Can be increased for complex queries, but be cautious with system memory limitations.
+		Description: The amount of memory allocated for each individual query operation (like sorting and hashing). This is per operation, so high values can increase memory usage for complex queries.
+		Default: 4MB
+		Recommendation: Can be increased for complex queries, but be cautious with system memory limitations.
 	5.	DB_POSTGRES_MAINTENANCE_WORK_MEM:
-	•	Description: The memory PostgreSQL uses for maintenance operations such as VACUUM, CREATE INDEX, and ALTER TABLE.
-	•	Default: 64MB
-	•	Recommendation: Can be increased for faster maintenance operations, especially on large tables.
+		Description: The memory PostgreSQL uses for maintenance operations such as VACUUM, CREATE INDEX, and ALTER TABLE.
+		Default: 64MB
+		Recommendation: Can be increased for faster maintenance operations, especially on large tables.
 	6.	DB_POSTGRES_WAL_BUFFERS:
-	•	Description: The amount of memory allocated to the write-ahead log (WAL) buffers, affecting the performance of transaction logging.
-	•	Default: 16MB
-	•	Recommendation: Larger values can improve write-heavy workloads, but higher values should be used cautiously to prevent excessive memory use.
+		Description: The amount of memory allocated to the write-ahead log (WAL) buffers, affecting the performance of transaction logging.
+		Default: 16MB
+		Recommendation: Larger values can improve write-heavy workloads, but higher values should be used cautiously to prevent excessive memory use.
 	7.	DB_POSTGRES_CHECKPOINT_COMPLETION_TARGET:
-	•	Description: Controls the spread of checkpoints over time, aiming to reduce I/O spikes. Higher values reduce the frequency of checkpoints, but increase WAL file size.
-	•	Default: 0.5
-	•	Recommendation: Set to 0.9 to reduce I/O spikes for write-heavy applications.
+		Description: Controls the spread of checkpoints over time, aiming to reduce I/O spikes. Higher values reduce the frequency of checkpoints, but increase WAL file size.
+		Default: 0.5
+		Recommendation: Set to 0.9 to reduce I/O spikes for write-heavy applications.
 	8.	DB_POSTGRES_RANDOM_PAGE_COST:
-	•	Description: Used by PostgreSQL’s query planner to estimate the cost of non-sequential page accesses (e.g., index scans). A lower value favors index scans, while a higher value favors sequential scans.
-	•	Default: 4.0
-	•	Recommendation: Can be set to 1.1 for SSD/NVMe systems to favor index scans over sequential scans, as these devices have lower random access costs.
+		Description: Used by PostgreSQL’s query planner to estimate the cost of non-sequential page accesses (e.g., index scans). A lower value favors index scans, while a higher value favors sequential scans.
+		Default: 4.0
+		Recommendation: Can be set to 1.1 for SSD/NVMe systems to favor index scans over sequential scans, as these devices have lower random access costs.
 
 # PostgreSQL Tuning Based on Machine Configuration
 
