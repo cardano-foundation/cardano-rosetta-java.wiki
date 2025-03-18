@@ -96,6 +96,8 @@ Parameter Descriptions:
 - **Low IOPS & SSD**: Tuning is more conservative. Focus on optimizing shared buffers, work memory, and connection count for moderate workloads.
 - **High IOPS & NVMe**: Can handle more aggressive tuning, especially for workloads that involve heavy writes and large data sets. Increase shared buffers, effective cache size, and connection limits as needed.
 
+---
+
 ### Explanation:
 	-	Configuration ID: Sequential ID to identify different machine sizes.
 	-	CPU Core Count: The number of CPU cores for the machine.
