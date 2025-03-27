@@ -6,6 +6,47 @@
 ## Connect to psql inside of docker container:
 `PGPASSWORD=weakpwd#123_d psql -h localhost -p 5432 -d rosetta-java  -U rosetta_db_admin`
 
+## Schema list
+`SELECT schema_name FROM information_schema.schemata;`
+or
+`\dn\
+
+## pin default schema
+`SET search_path TO mainnet;`
+
+## list tables
+`\dt`
+
+```
+rosetta-java=> \dt
+                       List of relations
+ Schema  |           Name           | Type  |      Owner
+---------+--------------------------+-------+------------------
+ mainnet | address                  | table | rosetta_db_admin
+ mainnet | address_utxo             | table | rosetta_db_admin
+ mainnet | block                    | table | rosetta_db_admin
+ mainnet | cost_model               | table | rosetta_db_admin
+ mainnet | cursor_                  | table | rosetta_db_admin
+ mainnet | delegation               | table | rosetta_db_admin
+ mainnet | epoch_param              | table | rosetta_db_admin
+ mainnet | era                      | table | rosetta_db_admin
+ mainnet | error                    | table | rosetta_db_admin
+ mainnet | flyway_schema_history    | table | rosetta_db_admin
+ mainnet | invalid_transaction      | table | rosetta_db_admin
+ mainnet | local_epoch_param        | table | rosetta_db_admin
+ mainnet | pool_registration        | table | rosetta_db_admin
+ mainnet | pool_retirement          | table | rosetta_db_admin
+ mainnet | protocol_params_proposal | table | rosetta_db_admin
+ mainnet | rollback                 | table | rosetta_db_admin
+ mainnet | stake_registration       | table | rosetta_db_admin
+ mainnet | transaction              | table | rosetta_db_admin
+ mainnet | transaction_size         | table | rosetta_db_admin
+ mainnet | transaction_witness      | table | rosetta_db_admin
+ mainnet | tx_input                 | table | rosetta_db_admin
+ mainnet | withdrawal               | table | rosetta_db_admin
+(22 rows)
+```
+
 ## Postgres Config File Location:
 ```
 /var/lib/postgresql/data/postgresql.conf
