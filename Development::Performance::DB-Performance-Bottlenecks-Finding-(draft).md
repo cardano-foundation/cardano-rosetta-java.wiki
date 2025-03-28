@@ -9,7 +9,7 @@
 ## Schema list
 `SELECT schema_name FROM information_schema.schemata;`
 or
-`\dn\`
+`\dn`
 
 ## pin default schema
 `SET search_path TO mainnet;`
